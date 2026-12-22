@@ -1,0 +1,25 @@
+Spans of two requests from scripts/demo.py, exported from Phoenix. Times in milliseconds.
+
+POST /requests                                   608.5
+  POST /requests                                 607.9
+    fastapi.dependencies                           0.4
+    fastapi.endpoint                             606.9
+      db                                           5.2
+      db                                           3.3
+      classify                                   567.7
+      db                                           7.9
+      order_lookup                                 7.0
+      db                                           4.3
+      db                                           4.0
+    fastapi.serialization                          0.0
+
+POST /requests/{request_id}/approve               28.3
+  POST /requests/{request_id}/approve             28.0
+    fastapi.dependencies                           0.3
+    fastapi.endpoint                              27.2
+      db                                           3.7
+      db                                           4.2
+      db                                           3.2
+      refund                                      11.9
+      db                                           4.1
+    fastapi.serialization                          0.1

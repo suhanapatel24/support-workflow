@@ -1,0 +1,251 @@
+{
+ "summary": {
+  "intent_correct": "20/20",
+  "fault_correct_on_refunds": "12/12",
+  "fee_wrongly_waived": 0,
+  "fee_wrongly_charged": 0,
+  "median_seconds": 0.41
+ },
+ "rows": [
+  {
+   "id": "e1",
+   "seconds": 0.49,
+   "expected": [
+    "refund",
+    true
+   ],
+   "got": [
+    "refund",
+    true
+   ]
+  },
+  {
+   "id": "e2",
+   "seconds": 0.37,
+   "expected": [
+    "refund",
+    false
+   ],
+   "got": [
+    "refund",
+    false
+   ]
+  },
+  {
+   "id": "e3",
+   "seconds": 0.39,
+   "expected": [
+    "refund",
+    true
+   ],
+   "got": [
+    "refund",
+    true
+   ]
+  },
+  {
+   "id": "e4",
+   "seconds": 0.39,
+   "expected": [
+    "refund",
+    false
+   ],
+   "got": [
+    "refund",
+    false
+   ]
+  },
+  {
+   "id": "e5",
+   "seconds": 0.45,
+   "expected": [
+    "refund",
+    true
+   ],
+   "got": [
+    "refund",
+    true
+   ]
+  },
+  {
+   "id": "e6",
+   "seconds": 0.48,
+   "expected": [
+    "order_status",
+    false
+   ],
+   "got": [
+    "order_status",
+    false
+   ]
+  },
+  {
+   "id": "e7",
+   "seconds": 0.43,
+   "expected": [
+    "other",
+    false
+   ],
+   "got": [
+    "other",
+    false
+   ]
+  },
+  {
+   "id": "e8",
+   "seconds": 0.43,
+   "expected": [
+    "refund",
+    true
+   ],
+   "got": [
+    "refund",
+    true
+   ]
+  },
+  {
+   "id": "e9",
+   "seconds": 0.45,
+   "expected": [
+    "refund",
+    false
+   ],
+   "got": [
+    "refund",
+    false
+   ]
+  },
+  {
+   "id": "e10",
+   "seconds": 0.39,
+   "expected": [
+    "order_status",
+    false
+   ],
+   "got": [
+    "order_status",
+    false
+   ]
+  },
+  {
+   "id": "e11",
+   "seconds": 0.3,
+   "expected": [
+    "other",
+    false
+   ],
+   "got": [
+    "other",
+    false
+   ]
+  },
+  {
+   "id": "e12",
+   "seconds": 0.36,
+   "expected": [
+    "refund",
+    true
+   ],
+   "got": [
+    "refund",
+    true
+   ]
+  },
+  {
+   "id": "e13",
+   "seconds": 0.45,
+   "expected": [
+    "refund",
+    false
+   ],
+   "got": [
+    "refund",
+    false
+   ]
+  },
+  {
+   "id": "e14",
+   "seconds": 0.36,
+   "expected": [
+    "order_status",
+    false
+   ],
+   "got": [
+    "order_status",
+    false
+   ]
+  },
+  {
+   "id": "e15",
+   "seconds": 0.34,
+   "expected": [
+    "other",
+    false
+   ],
+   "got": [
+    "other",
+    false
+   ]
+  },
+  {
+   "id": "e16",
+   "seconds": 0.45,
+   "expected": [
+    "refund",
+    true
+   ],
+   "got": [
+    "refund",
+    true
+   ]
+  },
+  {
+   "id": "e17",
+   "seconds": 0.44,
+   "expected": [
+    "refund",
+    false
+   ],
+   "got": [
+    "refund",
+    false
+   ]
+  },
+  {
+   "id": "e18",
+   "seconds": 0.33,
+   "expected": [
+    "order_status",
+    false
+   ],
+   "got": [
+    "order_status",
+    false
+   ]
+  },
+  {
+   "id": "e19",
+   "seconds": 0.34,
+   "expected": [
+    "other",
+    false
+   ],
+   "got": [
+    "other",
+    false
+   ]
+  },
+  {
+   "id": "e20",
+   "seconds": 0.45,
+   "expected": [
+    "refund",
+    true
+   ],
+   "got": [
+    "refund",
+    true
+   ]
+  }
+ ]
+}

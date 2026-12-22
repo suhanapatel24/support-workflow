@@ -1,0 +1,24 @@
+name: ci
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:17-alpine
+        env:
+          POSTGRES_USER: support
+          POSTGRES_DB: support_test
+          POSTGRES_HOST_AUTH_METHOD: trust  # throwaway database that lives only during this job
+        ports: ["54329:5432"]
+        options: --health-cmd "pg_isready -U support" --health-interval 5s --health-retries 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: pip install -r requirements-dev.txt
+      - run: pytest -q
+      - run: docker build -t support-workflow .

@@ -32,6 +32,7 @@ def decide(policy: dict, order: dict, intent: str, claims_fault: bool, today: da
     if amount <= 0:
         return to_person("A member of staff will review this.")
     action = {"type": "refund", "order_id": order["id"], "amount_cents": amount, "currency": "USD",
-              "basis": "customer reports a fault" if claims_fault else "change of mind, fee deducted",
+              "basis": ("model read a reported fault; check the message" if claims_fault
+                        else "change of mind, fee deducted"),
               "policy_version": policy["version"]}
     return {"propose": action, "outcome": None, "reply": "Your refund request is waiting for staff approval."}

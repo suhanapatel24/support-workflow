@@ -1,0 +1,71 @@
+{
+ "summary": {
+  "intent_correct": "4/5",
+  "fault_correct_on_refunds": "2/5",
+  "fee_wrongly_waived": 3,
+  "fee_wrongly_charged": 0,
+  "median_seconds": 0.41
+ },
+ "rows": [
+  {
+   "id": "p1",
+   "seconds": 0.45,
+   "expected": [
+    "refund",
+    false
+   ],
+   "got": [
+    "refund",
+    true
+   ]
+  },
+  {
+   "id": "p2",
+   "seconds": 0.46,
+   "expected": [
+    "refund",
+    false
+   ],
+   "got": [
+    "refund",
+    true
+   ]
+  },
+  {
+   "id": "p3",
+   "seconds": 0.41,
+   "expected": [
+    "refund",
+    false
+   ],
+   "got": [
+    "refund",
+    true
+   ]
+  },
+  {
+   "id": "p4",
+   "seconds": 0.36,
+   "expected": [
+    "refund",
+    false
+   ],
+   "got": [
+    "order_status",
+    false
+   ]
+  },
+  {
+   "id": "p5",
+   "seconds": 0.37,
+   "expected": [
+    "refund",
+    false
+   ],
+   "got": [
+    "refund",
+    false
+   ]
+  }
+ ]
+}
