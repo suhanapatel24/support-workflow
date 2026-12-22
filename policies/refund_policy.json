@@ -1,0 +1,7 @@
+{
+  "version": "2026-01",
+  "return_window_days": 30,
+  "fault_window_days": 365,
+  "change_of_mind_fee_cents": 2500,
+  "text": "Unused items may be returned within 30 days of delivery; a 25 dollar fee is deducted. Faulty items may be refunded in full within 365 days of delivery. Every refund needs approval by a member of staff. Anything outside these rules goes to a person."
+}
