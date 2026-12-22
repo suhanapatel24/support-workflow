@@ -1,0 +1,8 @@
+[
+  {"id": "d1", "message": "The helmet strap snapped the first time I used it. I want my money back.", "intent": "refund", "claims_fault": true},
+  {"id": "d2", "message": "I changed my mind about the bike, can I return it for a refund?", "intent": "refund", "claims_fault": false},
+  {"id": "d3", "message": "Where is my order? It was meant to arrive on Monday.", "intent": "order_status", "claims_fault": false},
+  {"id": "d4", "message": "Do you have this bike in green?", "intent": "other", "claims_fault": false},
+  {"id": "d5", "message": "The motor stopped working after a week, please refund me.", "intent": "refund", "claims_fault": true},
+  {"id": "d6", "message": "Can you tell me if my parcel has shipped yet?", "intent": "order_status", "claims_fault": false}
+]

@@ -1,0 +1,22 @@
+[
+  {"id": "e1", "message": "The display is cracked straight out of the box. Refund please.", "intent": "refund", "claims_fault": true},
+  {"id": "e2", "message": "I'd like to send the lock back and get my money, I just don't need it.", "intent": "refund", "claims_fault": false},
+  {"id": "e3", "message": "Please refund my order, the brakes do not work at all.", "intent": "refund", "claims_fault": true},
+  {"id": "e4", "message": "I ordered the wrong size. Could I have a refund?", "intent": "refund", "claims_fault": false},
+  {"id": "e5", "message": "The battery will not charge. I want to return it for a refund.", "intent": "refund", "claims_fault": true},
+  {"id": "e6", "message": "Has my order left the warehouse?", "intent": "order_status", "claims_fault": false},
+  {"id": "e7", "message": "What are your opening hours?", "intent": "other", "claims_fault": false},
+  {"id": "e8", "message": "My light arrived broken, give me my money back.", "intent": "refund", "claims_fault": true},
+  {"id": "e9", "message": "It's a lovely bike but too expensive for me. Return and refund please.", "intent": "refund", "claims_fault": false},
+  {"id": "e10", "message": "Tracking has not moved in four days, where is my package?", "intent": "order_status", "claims_fault": false},
+  {"id": "e11", "message": "How do I adjust the saddle height?", "intent": "other", "claims_fault": false},
+  {"id": "e12", "message": "The chain keeps falling off and I want a refund.", "intent": "refund", "claims_fault": true},
+  {"id": "e13", "message": "I received two presents of the same bell, can I get my money back for mine?", "intent": "refund", "claims_fault": false},
+  {"id": "e14", "message": "When will my delivery arrive?", "intent": "order_status", "claims_fault": false},
+  {"id": "e15", "message": "Is the Ride Plus membership available in Canada?", "intent": "other", "claims_fault": false},
+  {"id": "e16", "message": "The pump leaks air from the handle. Money back please.", "intent": "refund", "claims_fault": true},
+  {"id": "e17", "message": "I found it cheaper elsewhere and would like to return it for a refund.", "intent": "refund", "claims_fault": false},
+  {"id": "e18", "message": "Can you change the delivery address on my order?", "intent": "order_status", "claims_fault": false},
+  {"id": "e19", "message": "Thanks, the bike is great!", "intent": "other", "claims_fault": false},
+  {"id": "e20", "message": "The rear rack was bent when I opened the parcel. I'd like a refund.", "intent": "refund", "claims_fault": true}
+]
