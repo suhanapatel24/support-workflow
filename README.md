@@ -136,4 +136,4 @@ approval page, a larger set of real-style tickets and a deployment.
 ## Credits
 
 Studied: FastAPI, LangGraph and LangSmith docs, Docker, GitHub Actions and Cloud Run guides, Phoenix,
-OpenTelemetry and OWASP Top 10. Built with help from Claude Code.
+OpenTelemetry and OWASP Top 10.
